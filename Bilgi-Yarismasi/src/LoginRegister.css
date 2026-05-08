@@ -1,0 +1,217 @@
+/* --- 1. TARAYICI SIFIRLAMA (EN ÖNEMLİ KISIM) --- */
+/* Bu kısım kenarlardaki beyaz/gri boşlukları yok eder */
+body, html, #root {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden; /* Sayfada scroll bar çıkmasını engeller */
+    box-sizing: border-box;
+}
+
+/* --- 2. ANA KAPSAYICI (TAM EKRAN) --- */
+.auth-container {
+    display: flex;
+    width: 100vw;       /* Ekran genişliğinin tamamı */
+    height: 100vh;      /* Ekran yüksekliğinin tamamı */
+    position: absolute; /* Sayfaya çivile */
+    top: 0;
+    left: 0;
+    background-color: #ecf0f1; /* Arka plan rengi */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* --- SOL TARAF (LOGO) --- */
+.auth-left {
+    flex: 1; /* Ekranın yarısı */
+    background: radial-gradient(circle at center, #2c3e50 0%, #000000 100%);
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+    box-shadow: 10px 0 30px rgba(0,0,0,0.5); 
+    z-index: 2;
+    position: relative; /* Eğer gerekirse diye */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+    /* Gölge efektini biraz daha belirgin yapalım ki ayrım belli olsun */
+    box-shadow: 10px 0 30px rgba(0,0,0,0.5); 
+    z-index: 2; /* Sağ tarafın üstüne gölgesi düşsün */
+}
+
+.game-logo {
+    font-size: 4rem;
+    font-weight: 800;
+    color: #ffd700;
+    text-shadow: 0 0 25px rgba(255, 215, 0, 0.6);
+    margin: 0;
+    letter-spacing: 3px;
+    text-align: center;
+}
+
+
+/* --- SAĞ TARAF (FORM) --- */
+.auth-right {
+    flex: 1; /* Ekranın diğer yarısı */
+    background-color: #ecf0f1; /* Sağ tarafın zemin rengi */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+/* Form Kutusu */
+.auth-box {
+    width: 100%;
+    max-width: 420px;
+    padding: 50px;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+    text-align: center;
+    z-index: 1;
+}
+
+.auth-box h2 {
+    margin-bottom: 30px;
+    color: #2c3e50;
+    font-size: 2.2rem;
+    font-weight: 700;
+}
+
+/* Form Elemanları */
+/* LoginRegister.css */
+
+.auth-box input {
+    width: 100%;
+    padding: 16px;
+    margin-bottom: 15px;
+    border: 2px solid #eee;
+    border-radius: 10px;
+    font-size: 16px;
+    outline: none;
+    transition: all 0.3s ease;
+    
+    /* --- EKLENECEK KISIM BURASI --- */
+    background-color: #ffffff; /* Kutunun içi beyaz olsun */
+    color: #2c3e50;            /* Yazı rengi KOYU GRİ/LACİVERT olsun (Görünmesi için) */
+    /* ------------------------------ */
+}
+
+/* Tıklandığında da rengin bozulmaması için garantiye alalım */
+.auth-box input:focus {
+    border-color: #3498db;
+    background-color: #ffffff;
+    color: #2c3e50; /* Odaklanınca da koyu renk kalsın */
+    box-shadow: 0 0 0 4px rgba(52, 152, 219, 0.1);
+}
+.name-group {
+    display: flex;
+    gap: 15px;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 16px;
+    background: linear-gradient(to right, #27ae60, #2ecc71); /* Gradyan buton */
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    margin-top: 15px;
+    box-shadow: 0 5px 15px rgba(39, 174, 96, 0.3);
+}
+
+.submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(39, 174, 96, 0.4);
+}
+
+.submit-btn:active {
+    transform: translateY(0);
+}
+
+.toggle-text {
+    margin-top: 25px;
+    color: #7f8c8d;
+    font-size: 15px;
+}
+
+.toggle-text span {
+    color: #2980b9;
+    font-weight: bold;
+    cursor: pointer;
+    margin-left: 5px;
+    transition: color 0.2s;
+}
+
+.toggle-text span:hover {
+    color: #3498db;
+    text-decoration: underline;
+}
+
+/* --- MOBİL UYUMLULUK --- */
+@media (max-width: 900px) {
+    .auth-container {
+        flex-direction: column;
+    }
+
+    .auth-left {
+        flex: 0.4; /* Mobilde logo kısmı biraz daha küçük olsun */
+        padding: 30px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.3); /* Gölgeyi aşağı ver */
+    }
+
+    .game-logo {
+        font-size: 2.5rem;
+    }
+
+    .auth-right {
+        flex: 1;
+        background-color: #ecf0f1;
+        padding: 20px;
+    }
+    
+    .auth-box {
+        box-shadow: none;
+        background: transparent;
+        padding: 0;
+    }
+
+    .auth-box input {
+        background-color: white;
+    }
+}
+
+/* LoginRegister.css EN ALTA EKLE */
+
+.game-logo-img {
+    width: 500px; /* Logonun genişliğini buradan ayarla */
+    height: auto; /* Orantıyı bozmadan yüksekliği ayarlar */
+    margin-bottom: 20px;
+    
+    /* Eğer logon şeffaf PNG ise, etrafına hafif bir parlama ekleyelim */
+    filter: drop-shadow(0 0 15px rgba(255, 215, 0, 0.6)); 
+    
+    /* Hafif bir giriş animasyonu (isteğe bağlı) */
+    animation: logoFadeIn 1s ease-out;
+}
+
+@keyframes logoFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

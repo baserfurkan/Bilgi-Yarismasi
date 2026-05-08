@@ -1,0 +1,98 @@
+[
+  {
+    "ContainingType": "BilgiYarismasi.Controllers.QuizController",
+    "Method": "DeleteUser",
+    "RelativePath": "api/Quiz/kullanici-sil/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BilgiYarismasi.Controllers.QuizController",
+    "Method": "Login",
+    "RelativePath": "api/Quiz/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "loginReq",
+        "Type": "BilgiYarismasi.Controllers.QuizController\u002BLoginDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BilgiYarismasi.Controllers.QuizController",
+    "Method": "Register",
+    "RelativePath": "api/Quiz/register",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "Bilgi_Yarismasi.Models.Kullanici",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BilgiYarismasi.Controllers.QuizController",
+    "Method": "SaveScore",
+    "RelativePath": "api/Quiz/skor-kaydet",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "skorData",
+        "Type": "Bilgi_Yarismasi.Models.Skor",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BilgiYarismasi.Controllers.QuizController",
+    "Method": "GetLeaderboard",
+    "RelativePath": "api/Quiz/skorlar",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "tur",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BilgiYarismasi.Controllers.QuizController",
+    "Method": "GetQuestions",
+    "RelativePath": "api/Quiz/sorular",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "adet",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

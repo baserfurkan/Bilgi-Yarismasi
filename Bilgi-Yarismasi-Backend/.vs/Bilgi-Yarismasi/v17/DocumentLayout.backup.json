@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ceesa\\source\\repos\\Bilgi-Yarismasi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6AFBEC7D-05E0-426E-8808-F09D5C3FE4F8}|Bilgi-Yarismasi\\Bilgi-Yarismasi.csproj|c:\\users\\ceesa\\source\\repos\\bilgi-yarismasi\\bilgi-yarismasi\\controllers\\quizcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AFBEC7D-05E0-426E-8808-F09D5C3FE4F8}|Bilgi-Yarismasi\\Bilgi-Yarismasi.csproj|solutionrelative:bilgi-yarismasi\\controllers\\quizcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AFBEC7D-05E0-426E-8808-F09D5C3FE4F8}|Bilgi-Yarismasi\\Bilgi-Yarismasi.csproj|c:\\users\\ceesa\\source\\repos\\bilgi-yarismasi\\bilgi-yarismasi\\models\\entities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AFBEC7D-05E0-426E-8808-F09D5C3FE4F8}|Bilgi-Yarismasi\\Bilgi-Yarismasi.csproj|solutionrelative:bilgi-yarismasi\\models\\entities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AFBEC7D-05E0-426E-8808-F09D5C3FE4F8}|Bilgi-Yarismasi\\Bilgi-Yarismasi.csproj|c:\\users\\ceesa\\source\\repos\\bilgi-yarismasi\\bilgi-yarismasi\\data\\quizcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AFBEC7D-05E0-426E-8808-F09D5C3FE4F8}|Bilgi-Yarismasi\\Bilgi-Yarismasi.csproj|solutionrelative:bilgi-yarismasi\\data\\quizcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AFBEC7D-05E0-426E-8808-F09D5C3FE4F8}|Bilgi-Yarismasi\\Bilgi-Yarismasi.csproj|c:\\users\\ceesa\\source\\repos\\bilgi-yarismasi\\bilgi-yarismasi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6AFBEC7D-05E0-426E-8808-F09D5C3FE4F8}|Bilgi-Yarismasi\\Bilgi-Yarismasi.csproj|solutionrelative:bilgi-yarismasi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AFBEC7D-05E0-426E-8808-F09D5C3FE4F8}|Bilgi-Yarismasi\\Bilgi-Yarismasi.csproj|c:\\users\\ceesa\\source\\repos\\bilgi-yarismasi\\bilgi-yarismasi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AFBEC7D-05E0-426E-8808-F09D5C3FE4F8}|Bilgi-Yarismasi\\Bilgi-Yarismasi.csproj|solutionrelative:bilgi-yarismasi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "QuizController.cs",
+              "DocumentMoniker": "C:\\Users\\ceesa\\source\\repos\\Bilgi-Yarismasi\\Bilgi-Yarismasi\\Controllers\\QuizController.cs",
+              "RelativeDocumentMoniker": "Bilgi-Yarismasi\\Controllers\\QuizController.cs",
+              "ToolTip": "C:\\Users\\ceesa\\source\\repos\\Bilgi-Yarismasi\\Bilgi-Yarismasi\\Controllers\\QuizController.cs",
+              "RelativeToolTip": "Bilgi-Yarismasi\\Controllers\\QuizController.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAcwLsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T15:44:25.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ceesa\\source\\repos\\Bilgi-Yarismasi\\Bilgi-Yarismasi\\Program.cs",
+              "RelativeDocumentMoniker": "Bilgi-Yarismasi\\Program.cs",
+              "ToolTip": "C:\\Users\\ceesa\\source\\repos\\Bilgi-Yarismasi\\Bilgi-Yarismasi\\Program.cs",
+              "RelativeToolTip": "Bilgi-Yarismasi\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T15:43:37.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ceesa\\source\\repos\\Bilgi-Yarismasi\\Bilgi-Yarismasi\\appsettings.json",
+              "RelativeDocumentMoniker": "Bilgi-Yarismasi\\appsettings.json",
+              "ToolTip": "C:\\Users\\ceesa\\source\\repos\\Bilgi-Yarismasi\\Bilgi-Yarismasi\\appsettings.json",
+              "RelativeToolTip": "Bilgi-Yarismasi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-25T15:42:49.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "QuizContext.cs",
+              "DocumentMoniker": "C:\\Users\\ceesa\\source\\repos\\Bilgi-Yarismasi\\Bilgi-Yarismasi\\Data\\QuizContext.cs",
+              "RelativeDocumentMoniker": "Bilgi-Yarismasi\\Data\\QuizContext.cs",
+              "ToolTip": "C:\\Users\\ceesa\\source\\repos\\Bilgi-Yarismasi\\Bilgi-Yarismasi\\Data\\QuizContext.cs",
+              "RelativeToolTip": "Bilgi-Yarismasi\\Data\\QuizContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T15:42:14.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Entities.cs",
+              "DocumentMoniker": "C:\\Users\\ceesa\\source\\repos\\Bilgi-Yarismasi\\Bilgi-Yarismasi\\Models\\Entities.cs",
+              "RelativeDocumentMoniker": "Bilgi-Yarismasi\\Models\\Entities.cs",
+              "ToolTip": "C:\\Users\\ceesa\\source\\repos\\Bilgi-Yarismasi\\Bilgi-Yarismasi\\Models\\Entities.cs",
+              "RelativeToolTip": "Bilgi-Yarismasi\\Models\\Entities.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T15:41:07.139Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

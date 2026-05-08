@@ -1,0 +1,6 @@
+@Bilgi_Yarismasi_HostAddress = http://localhost:5123
+
+GET {{Bilgi_Yarismasi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
